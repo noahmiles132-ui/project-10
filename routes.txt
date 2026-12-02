@@ -1,0 +1,3 @@
+R01|Main Campus|MARC Train Station
+R02|Student Center|Residence Halls
+R03|Main Campus|Shopping Center
