@@ -1,0 +1,2 @@
+BUS101|Campus Shuttle 1|20|true|Diesel
+BUS102|Campus Shuttle 2|14|true|Electric
